@@ -8,7 +8,7 @@
 
 
 <img width="100px" src="./Pictures/Cys Badge.png"  />
-[![HTB Badge](https://htbbadge.tech)](https://profile.hackthebox.com/profile/019c9fee-fe14-7059-b702-705d91a0f128))
+[![TryHackMe](https://amazonaws.com)](https://tryhackme.com/p/t4ngosi3rr4))
 
 <h1 align="left">Muhammad Talha Siddiqui</h1>
 
