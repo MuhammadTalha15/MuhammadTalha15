@@ -2,6 +2,8 @@
   <img width="1210px" src="./Pictures/black.jpg"  />
 </div>
 
+<script src="https://tryhackme.com/badge/t/326745efe2b18305373b0dbaa3a6c529c072632c6d84c73c9f3adaf2b30136f567d7c5b3237eb1a1ca1847e761b4ba6d?theme=dark"></script>
+
 ###
 
 
