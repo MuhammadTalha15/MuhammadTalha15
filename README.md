@@ -2,7 +2,7 @@
   <img width="1210px" src="./Pictures/black.jpg"  />
 </div>
 
-<img src="https://cdn-images.tryhackme.com/public-profile/t4ngosi3rr4/badge-dark-e3312815b45a.png" alt="t4ngosi3rr4's TryHackMe badge." width="400">
+<img src="https://cdn-images.tryhackme.com/public-profile/t4ngosi3rr4/badge-dark-e3312815b45a.png" alt="t4ngosi3rr4's TryHackMe badge." width="1210px">
 
 ###
 
