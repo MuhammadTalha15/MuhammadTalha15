@@ -7,8 +7,8 @@
 ###
 
 
-<img width="100px" src="./Pictures/Cys Badge.png"  />
-[![TryHackMe](https://amazonaws.com)](https://tryhackme.com/p/t4ngosi3rr4))
+<!-- <img width="100px" src="./Pictures/Cys Badge.png"  />
+[![TryHackMe](https://amazonaws.com)](https://tryhackme.com/p/t4ngosi3rr4)) -->
 
 <h1 align="left">Muhammad Talha Siddiqui</h1>
 
