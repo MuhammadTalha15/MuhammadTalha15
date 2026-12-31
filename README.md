@@ -8,6 +8,7 @@
 
 
 <img width="100px" src="./Pictures/Cys Badge.png"  />
+[![HTB Badge](https://www.htbbadge.tech/api/badge?user=019c9fee-fe14-7059-b702-705d91a0f128)]
 <h1 align="left">Muhammad Talha Siddiqui</h1>
 
 ###
